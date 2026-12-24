@@ -5,7 +5,7 @@ from dotenv import load_dotenv
 
 from planner import plan_execution_strategy
 from init_router import goal_executive_router
-from registery.agents_registery import REGISTERED_AGENTS, EXECUTION_AGENTS_REGISTRY, CALL_GOAL_AGENTS, CALL_EXECUTION_AGENTS
+from registry.agents_registery import REGISTERED_AGENTS, EXECUTION_AGENTS_REGISTRY, CALL_GOAL_AGENTS, CALL_EXECUTION_AGENTS
 
 
 def main():
