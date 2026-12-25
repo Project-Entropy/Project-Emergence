@@ -12,7 +12,7 @@ def main():
     query = input("Ask Anything: ")
     
     routing_decision = json.loads(goal_executive_router(query))
-    call_goal_agents = CALL_GOAL_AGENTS[routing_decision["agent"]](routing_decision["query"])
+    call_goal_agents = CALL_GOAL_AGENTS[routing_decision["agent"]]("\n\nROUTER MAIN WORKING QUERY" + routing_decision["query"] + "\n\nUSER QUERY (Only for Reference)" + query)
 
     if call_goal_agents.startswith("NOT"):
         print("Github Agent thinks that the query is NOT_RELEVANT to the github repositories.\nTOOL CALL REJECTED BY AGENT.\n...")
